@@ -1,0 +1,24 @@
+SHAP ANALYSIS SUMMARY
+=====================
+
+Model: Auxiliary Binary XGBoost
+Target: Class 3 (Combined) versus Classes 0, 1, and 2
+Samples explained: 200
+Features: 19
+
+Top features by mean absolute SHAP value:
+                      Feature Mean_Absolute_SHAP
+  Difficulty_Organizing_Tasks             2.2151
+        Learning_Difficulties             0.4432
+            Focus_Score_Video             0.2808
+    Anxiety_Depression_Levels             0.1202
+                          Age             0.0715
+  Daily_Walking_Running_Hours             0.0558
+      Daily_Phone_Usage_Hours             0.0451
+         Daily_Activity_Hours             0.0447
+                  Sleep_Hours             0.0307
+ Daily_Coffee_Tea_Consumption             0.0293
+
+Interpretation limitation:
+SHAP values explain this auxiliary binary model's predictions.
+They do not establish causality or clinical validity.

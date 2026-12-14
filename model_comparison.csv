@@ -1,0 +1,3 @@
+"Model","Accuracy","Macro_F1"
+"Multinomial Logistic Regression",0.6285,0.4427
+"Multiclass XGBoost",0.6377,0.4738

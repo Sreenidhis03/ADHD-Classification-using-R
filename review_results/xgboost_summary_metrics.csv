@@ -1,0 +1,2 @@
+"Model","Test_N","Accuracy","Macro_Precision","Macro_Recall","Macro_F1"
+"Saved multiclass XGBoost",1300,0.630769230769231,0.457659713243177,0.491927083333333,0.463306255941655
